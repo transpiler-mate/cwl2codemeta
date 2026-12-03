@@ -49,6 +49,11 @@ The actual `targetProduct` contains all supported metadata supplied by the CWL
 document. GitHub and GitLab repository URLs also produce platform-specific
 project links.
 
+!!! important "Python version support"
+
+    Starting with version 0.2.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
+
 ## Choose your path
 
 - [Convert your first CWL document](tutorials/first-steps.md).
