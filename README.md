@@ -34,6 +34,10 @@ When a source repository is supplied, the output is a
 metadata. GitHub and GitLab repository URLs are also used to derive links for
 continuous integration, issue tracking, and related project pages.
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Installation
 
 Install the plugin and a compatible Transpiler-Mate runtime in the same Python
